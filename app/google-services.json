@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "575001352672",
+    "project_id": "salasprueba-12",
+    "storage_bucket": "salasprueba-12.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:575001352672:android:ab596a67cfdfba388df385",
+        "android_client_info": {
+          "package_name": "com.salas.lab12salas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzNtHdSd361ZPzK_Lt0rnN8b_DzHkYOSc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:575001352672:android:1dcfc1619a8241b68df385",
+        "android_client_info": {
+          "package_name": "edu.pe.salas__lab12__leon"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzNtHdSd361ZPzK_Lt0rnN8b_DzHkYOSc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:575001352672:android:6adfe708f452f1498df385",
+        "android_client_info": {
+          "package_name": "edu.pe.salas_lab12"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzNtHdSd361ZPzK_Lt0rnN8b_DzHkYOSc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
